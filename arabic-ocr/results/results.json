@@ -1,0 +1,5 @@
+{
+ "HOG + kNN (classical baseline)": 0.7958333333333333,
+ "CNN from scratch": 0.9851190476190477,
+ "ResNet18 transfer learning (ImageNet)": 0.9839285714285714
+}

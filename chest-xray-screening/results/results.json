@@ -1,0 +1,35 @@
+{
+ "chosen C": 0.003,
+ "cross-validation ROC AUC (train patients)": 0.7803105327086761,
+ "test images": 160,
+ "test patients": 103,
+ "accuracy": 0.74375,
+ "balanced accuracy": 0.7135265700483092,
+ "ROC AUC": 0.7636714975845411,
+ "COVID-19 precision": 0.8490566037735849,
+ "COVID-19 recall (sensitivity)": 0.782608695652174,
+ "other pneumonia recall (specificity)": 0.6444444444444445,
+ "majority-class baseline accuracy": 0.71875,
+ "confusion matrix [[TN, FP], [FN, TP]]": [
+  [
+   29,
+   16
+  ],
+  [
+   25,
+   90
+  ]
+ ],
+ "by view": {
+  "PA": {
+   "images": 87,
+   "accuracy": 0.632183908045977,
+   "ROC AUC": 0.6414982164090369
+  },
+  "AP": {
+   "images": 73,
+   "accuracy": 0.8767123287671232,
+   "ROC AUC": 0.893640350877193
+  }
+ }
+}

@@ -1,0 +1,5 @@
+{
+ "Color + texture features, kNN": 0.8383905013192612,
+ "ResNet18 (frozen, ImageNet) + linear head": 0.9584432717678101,
+ "accuracy gain from transfer learning": 0.1200527704485489
+}

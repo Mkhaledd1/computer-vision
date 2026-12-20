@@ -1,0 +1,30 @@
+{
+ "raw-pixel logistic regression": 0.5775,
+ "ResNet18 transfer learning": 0.755,
+ "confusion matrix": [
+  [
+   76,
+   18,
+   4,
+   2
+  ],
+  [
+   13,
+   58,
+   28,
+   1
+  ],
+  [
+   7,
+   18,
+   72,
+   3
+  ],
+  [
+   1,
+   1,
+   2,
+   96
+  ]
+ ]
+}

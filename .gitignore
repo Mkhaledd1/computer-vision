@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Data and large media (keep only the small demo files)
+data/
+datasets/
+output/
+*.mp4
+*.avi
+*.mov
+*.pt
+*.pth
+!demo.gif
+
+# Secrets
+.env
+*.key
