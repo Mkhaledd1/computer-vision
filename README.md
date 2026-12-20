@@ -17,6 +17,9 @@ results, how to run), `requirements.txt`, and demo GIF. Five are Tier 3 (advance
 | [crowd-density](crowd-density) | 3 | Crowd count, density heat-map, overcrowding alerts | 2.5% count error vs 5.2% baseline |
 | [chest-xray-screening](chest-xray-screening) | 3 | COVID-19 vs other pneumonia X-rays, with occlusion maps | ROC AUC 0.76, patient-level split |
 
+## Labs
+My weekly lab notebooks (Labs 1–7, 9, 10) are in [labs/](labs).
+
 ## How to run any project
 ```bash
 git clone https://github.com/Mkhaledd1/computer-vision
